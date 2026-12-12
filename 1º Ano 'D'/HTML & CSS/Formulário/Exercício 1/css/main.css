@@ -43,3 +43,9 @@ input{
 ::placeholder{
     color: rgb(255, 208, 0);
 }
+footer{
+    background-color: rgb(147, 174, 201);
+    padding: 0.5rem;
+    position: relative;
+    bottom: 0;
+}
