@@ -1,0 +1,16 @@
+*{
+    background-image: url(https://lens.usercontent.google.com/banana?agsi=CmdnbG9iYWw6OjAwMDA1NWNmZWM3MDAyNmQ6MDAwMDAwZWI6MTpjNjY2YmNiY2U3ODIwM2IzOjAwMDA1NWNmZWM3MDAyNmQ6MDAwMDAzMTVmZmMwMzM2ODowMDA2NjIxZjliOWNjZTNmEAIYASIKaW1hZ2UvanBlZw==);
+    background-repeat: no-repeat;
+    background-size: cover;      
+}
+input{
+    color: #776e62;
+    background-color: rgb(214, 208, 196);
+    height: 1.7rem;
+    width: 11.5rem;
+    font-family: cursive;
+    font-style: italic;
+    position: fixed;
+    top: 450px;
+    left: 673px; 
+}
