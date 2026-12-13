@@ -1,53 +1,80 @@
 body{
     background-image: url(https://i.pinimg.com/736x/e3/0a/e9/e30ae9397267d2c37b3cd70ca42eb5bd.jpg);
     background-repeat: no-repeat;
-    background-size: cover;      
+    background-size: cover; 
+    margin: 0px     
 }
 aside{
     position:absolute;
-    top: 0px;
-    left: 293px;
+    top: 7px;
+    left: 352px;
     align-items: center;
 }
 section{
     position:absolute;
-    top: 250px;
+    top: 225px;
     left: 800px;
     align-items: center;
 }
 .lado{
-    max-width: 55.8%;
-    border-radius: 20px;
-    
+    max-width: 50%;
+    border-radius: 20px; 
 }
 
 .fundo{
     position:absolute;
-    top: 0px;
-    left: 703px;
-    max-width: 34.1%;
+    top: 7px;
+    left: 720px;
+    max-width: 30.1%;
     pointer-events: none;
     border-radius: 20px;
 }
 .logo{
     position:absolute;
     top: 35px;
-    left: 845px;
+    left: 835px;
     max-width: 15%;
 }
 h4{
     position:absolute;
-    top: 195px;
-    left: 815px;;
+    top: 190px;
+    left: 805px;
     color: #776e62;
 }
 h5{
     color: #776e62;
     font-style: italic;
 }
+.prolog{
+    color: #776e62;
+    font-style: italic;
+    position: absolute;
+    top: 352px;
+}
 input{
-    
     background-image: none;
-    pointer-events: none;
-
+    position: relative;
+    z-index: 9999;
+    pointer-events: auto;
+    background-color: rgb(255, 255, 255);
+    border-color: #776e62;
+    color: #776e62;
+    border-radius: 5px;
+}
+footer{
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background-color: #776e62;
+    color: white;
+    text-align: center;
+    padding: 1px;
+    margin: 0px;
+}
+a{
+    color: white;
+}
+.entrar{
+    position: absolute;
+    top: 340px;
 }

@@ -1,7 +1,8 @@
-*{
+body{
     background-image: url(https://lens.usercontent.google.com/banana?agsi=CmdnbG9iYWw6OjAwMDA1NWNmZWM3MDAyNmQ6MDAwMDAwZWI6MTpjNjY2YmNiY2U3ODIwM2IzOjAwMDA1NWNmZWM3MDAyNmQ6MDAwMDAzMTVmZmMwMzM2ODowMDA2NjIxZjliOWNjZTNmEAIYASIKaW1hZ2UvanBlZw==);
     background-repeat: no-repeat;
-    background-size: cover;      
+    background-size: cover; 
+    margin: 0px     
 }
 input{
     color: #776e62;
@@ -13,4 +14,18 @@ input{
     position: fixed;
     top: 450px;
     left: 673px; 
+}
+footer{
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background-color: #776e62;
+    color: white;
+    text-align: center;
+    padding: 1px;
+    margin: 0px;
+    background-image: none;
+}
+a{
+    color: white;
 }
